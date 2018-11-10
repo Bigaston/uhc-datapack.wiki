@@ -1,5 +1,3 @@
-# Anneaux Magiques 
-
 Le scénario Anneaux Magiques ajoute des anneaux donnant des effets de potions. Ils doivent être équipés dans la hotbar, à n'importe quelle place. Pour le moments il y a deux anneaux différents. Il est important de mettre le knowledge book dans son inventaire pour recevoir les items.
 
 ## Jump Boost
