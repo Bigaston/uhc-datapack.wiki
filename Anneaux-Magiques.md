@@ -9,9 +9,9 @@ Cet anneau va donner un effet de jump boost niveau 1 tant qu'il est équipé.
 Cet anneau va donner un effet de résistance niveau 1 tant qu'il est équipé.
 
 ## Haste
-![Haste](https://github.com/Bigaston/uhc-datapack/blob/master/image/craft_haste.png)
+![Haste](https://github.com/Bigaston/uhc-datapack/blob/master/image/craft_haste.png)  
 Cet anneau va donner un effet de haste niveau 1 tant qu'il est équipé.
 
 ## Speed
-![Speed](https://github.com/Bigaston/uhc-datapack/blob/master/image/craft_speed.png)
+![Speed](https://github.com/Bigaston/uhc-datapack/blob/master/image/craft_speed.png)  
 Cet anneau va donner un effet de vitesse niveau 1 tant qu'il est équipé.
